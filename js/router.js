@@ -9,6 +9,7 @@ const routes = [
   { pattern: /^\/examen\/([^/]+)$/, tag: 'exam-taker-view', title: 'Resolver examen', params: ['id'] },
   { pattern: /^\/login$/, tag: 'login-view', title: 'Ingreso', guestOnly: true },
   { pattern: /^\/admin\/usuarios$/, tag: 'users-view', title: 'Gestión de usuarios', private: true },
+  { pattern: /^\/admin\/usuarios$/, tag: 'user_students_views', title: 'Gestión de estudiantes', private: true },
   { pattern: /^\/admin\/examenes$/, tag: 'exams-view', title: 'Gestión de exámenes', private: true },
   { pattern: /^\/admin\/resultados$/, tag: 'results-view', title: 'Resultados', private: true },
 ];

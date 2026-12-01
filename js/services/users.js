@@ -2,7 +2,7 @@ import { storage } from '../storage.js';
 import { uid, hash } from '../utils.js';
 
 const KEY = 'users';
-export const CARGOS = ['Administrativo', 'Docente'];
+export const CARGOS = ['Administrativo', 'Docente', 'Estudiante'];
 
 const all = () => storage.read(KEY, []);
 const save = (list) => storage.write(KEY, list);
