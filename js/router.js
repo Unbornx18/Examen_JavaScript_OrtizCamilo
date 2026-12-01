@@ -59,5 +59,7 @@ export function startRouter(outlet) {
   };
 
   window.addEventListener('hashchange', render);
+  // Al abrir la página sin ruta, muestra primero el ingreso de docentes.
+  if (!location.hash) location.replace('#/login');
   render();
 }
